@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="K5kVo6YNQXF6xKAvi8yFZVALRPvuhLr3mCSB7sGh2n0" />
     <title>Canberra Web Services Every Startup Should Use</title>
     <style>
         :root{--navy:#003366;--navy-dark:#00264d;--bg:#f4f4f4;--card:#fff}
@@ -45,7 +46,7 @@
     </p>
 
     <h2>Website Development — Strong Digital Foundations</h2>
-    <p>For startups, a professional website is one of the most important assets. It must communicate value, present your brand clearly, and convert visitors into paying customers. Quality Canberra web development focuses on creating a stable, high-performing website that adapts to your business goals.</p>
+    <p>For startups,a  <a href="https://webdesignincanberra.com.au/" target="_blank">professional websitte</a> is one of the most important assets. It must communicate value, present your brand clearly, and convert visitors into paying customers. Quality Canberra web development focuses on creating a stable, high-performing website that adapts to your business goals.</p>
     <ul>
         <li>Clean and secure coding</li>
         <li>Fast loading speed</li>
